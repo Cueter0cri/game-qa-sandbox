@@ -1,0 +1,6 @@
+{
+    "name": "GameQA.Health",
+    "references": [
+        "UnityEngine.UI"
+    ]
+}
